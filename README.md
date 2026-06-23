@@ -2,6 +2,8 @@
 
 > A read-only prompt for auditing Windows background power and compute usage.
 
+[中文版](README.zh-CN.md) | English
+
 This repository contains a bilingual prompt designed for AI coding agents or desktop assistants that need to inspect Windows background activity without changing system state.
 
 The core rule is simple:
